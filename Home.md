@@ -7,6 +7,6 @@
 **Описание программы:**
 
 * [Ввод](https://github.com/mz15/Conversion_tests/wiki/Input)
-* Вывод
-* Возможные ошибки
+* [Вывод](https://github.com/mz15/Conversion_tests/wiki/Output)
+* [Возможные ошибки](https://github.com/mz15/Conversion_tests/wiki/Errors)
 * Пример работы программы
