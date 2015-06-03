@@ -9,4 +9,4 @@
 * [Ввод](https://github.com/mz15/Conversion_tests/wiki/Input)
 * [Вывод](https://github.com/mz15/Conversion_tests/wiki/Output)
 * [Возможные ошибки](https://github.com/mz15/Conversion_tests/wiki/Errors)
-* Пример работы программы
+* [Описание форматов](https://github.com/mz15/Conversion_tests/wiki/Tests-format)
